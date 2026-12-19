@@ -16,13 +16,13 @@ No ads. No tracking. Free and open source.
 
 - [**Catalogue**](https://shlf.bid/#books): browse books, authors and series on the web,
   and help correct and complete them
-- [**Shelf for Android**](https://github.com/tn3w/Shelf): find, track, read and listen to
+- [**Shelf for Android**](https://github.com/shelf-books/android): find, track, read and listen to
   books, fully offline
 - [**bookinfo**](https://github.com/tn3w/bookinfo): look up books, authors, series, ISBNs
   and covers from your code, no API key needed
 
 ## Get involved
 
-- [Report a bug](https://github.com/tn3w/Shelf/issues/new/choose)
-- [Share an idea](https://github.com/tn3w/Shelf/discussions)
+- [Report a bug](https://github.com/shelf-books/android/issues/new/choose)
+- [Share an idea](https://github.com/shelf-books/android/discussions)
 - [Help translate](https://hosted.weblate.org/engage/shelf/)
