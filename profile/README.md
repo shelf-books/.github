@@ -21,8 +21,19 @@ No ads. No tracking. Free and open source.
 - [**bookinfo**](https://github.com/tn3w/bookinfo): look up books, authors, series, ISBNs
   and covers from your code, no API key needed
 
+Behind them:
+
+| Repository | Does |
+|---|---|
+| [site](https://github.com/shelf-books/site) | Website, API and editor at shlf.bid |
+| [catalogue](https://github.com/shelf-books/catalogue) | Builds the book database from open library data |
+| [crawler](https://github.com/shelf-books/crawler) | Collects facts about books from public book sites |
+| [covers](https://github.com/shelf-books/covers) | Cover proxy to host yourself |
+| [feedback](https://github.com/shelf-books/feedback) | Turns feedback mails from the app into issues |
+
 ## Get involved
 
+- [Add or correct a book](https://shlf.bid/edit), no account needed
 - [Report a bug](https://github.com/shelf-books/android/issues/new/choose)
 - [Share an idea](https://github.com/shelf-books/android/discussions)
-- [Help translate](https://shlf.bid/translate)
+- [Help translate](https://shlf.bid/translate) the app and the website
