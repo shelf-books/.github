@@ -25,4 +25,4 @@ No ads. No tracking. Free and open source.
 
 - [Report a bug](https://github.com/shelf-books/android/issues/new/choose)
 - [Share an idea](https://github.com/shelf-books/android/discussions)
-- [Help translate](https://hosted.weblate.org/engage/shelf/)
+- [Help translate](https://shlf.bid/translate)
