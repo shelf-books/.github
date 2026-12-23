@@ -18,7 +18,7 @@ No ads. No tracking. Free and open source.
   and help correct and complete them
 - [**Shelf for Android**](https://github.com/shelf-books/android): find, track, read and listen to
   books, fully offline
-- [**bookinfo**](https://github.com/tn3w/bookinfo): look up books, authors, series, ISBNs
+- [**bookinfo**](https://github.com/shelf-books/bookinfo): look up books, authors, series, ISBNs
   and covers from your code, no API key needed
 
 Behind them:
