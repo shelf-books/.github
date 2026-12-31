@@ -36,3 +36,5 @@ or [**share an idea**](https://github.com/shelf-books/android/discussions).
 - [crawler](https://github.com/shelf-books/crawler): collects facts about books from public book sites
 - [covers](https://github.com/shelf-books/covers): cover proxy to host yourself
 - [feedback](https://github.com/shelf-books/feedback): turns feedback mails from the app into issues
+
+All code is mirrored daily on [Codeberg](https://codeberg.org/shelf-books).
