@@ -1,0 +1,47 @@
+# Copyright the Shelf contributors
+# SPDX-License-Identifier: MIT
+
+name: Mirror
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        repository:
+          - .github
+          - android
+          - bookinfo
+          - catalogue
+          - covers
+          - crawler
+          - desktop
+          - feedback
+          - site
+    steps:
+      # Never forced and never deleting, so that nothing lost here is lost on the mirror.
+      - run: |
+          git clone --bare "https://github.com/shelf-books/$REPOSITORY" mirror
+          git -C mirror push "https://tn3w:$TOKEN@codeberg.org/shelf-books/$REPOSITORY" \
+            HEAD "refs/tags/*:refs/tags/*"
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          TOKEN: ${{ secrets.CODEBERG_TOKEN }}
+
+  # GitHub stops schedules after 60 days without a commit, enabling restarts the count.
+  keep-schedule:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow enable mirror.yml --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
